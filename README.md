@@ -1,6 +1,6 @@
 # Smart Campus Attendance System (Android App)
 
-This repository contains the native Android application for the [Smart Campus Attendance System](https://github.com/YourUsername/Smart-Attendance-Server). This app serves as the student-facing frontend, allowing students to securely mark their attendance from their personal devices.
+This repository contains the native Android application for the [Smart Campus Attendance System](https://github.com/poovithazhank2021-beep/smart-attendance-server). This app serves as the student-facing frontend, allowing students to securely mark their attendance from their personal devices.
 
 This app is built in **Java** using **Android Studio** and connects to a live, deployed **Python/Django REST API** for all its data and logic.
 
